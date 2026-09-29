@@ -158,12 +158,5 @@
     "group": "normal",
     "enabled": true,
     "priority": 1
-  },{
-  "id": "huangguo",
-  "name": "黄果短剧",
-  "baseUrl": "https://huangguoai.com",
-  "group": "normal",
-  "enabled": true,
-  "priority": 1
-}
+  }
 ]
